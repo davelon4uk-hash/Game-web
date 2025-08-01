@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content=
+"width=device-width, initial-scale=1.0">
+    <title>
+        Math Sprint Game
+    </title>
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+    <div class="welcome-screen" id="welcomeScreen">
+    <h1>Welcome to Math Sprint!</h1>
+    <p>Test your math skills against the clock.</p>
+    <button onclick="showGame()">Play Game</button>
+  </div>
+    <div class="container" id="gameScreen" style="display: none;">
+        <h1>
+            Math Sprint Game
+        </h1>
+        <p id="problem"></p>
+        <div class="options" id="options"></div>
+        <p id="result"></p>
+        <p class="score">
+            Score: 
+            <span id="currentScore">0</span>
+        </p>
+        <p id="timer">
+            Time: 
+            <span id="time">40</span> 
+            seconds
+        </p>
+        <p id="difficultyGroup">
+          Difficulty: 
+          <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+          <option value="impossible">Impossible</option>
+          </select>
+        </p>
+        <button id="startButton" onclick="startGame()">
+            Start Game
+        </button>
+        <button id="resetButton" onclick="resetGame()">
+            Reset Game
+        </button>
+        <button id="musicToggle" onclick="toggleMusic()" style="display: none;">
+           Mute / Unmute Music
+        </button>
+        <p id="highScore">
+            High Score: 
+            <span id="highScoreValue">0</span>
+        </p>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
